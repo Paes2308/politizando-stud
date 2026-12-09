@@ -10,7 +10,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Extrair projeto
-        run: unzip -o Politizando_Android_Projeto_V2_IA.zip
+        run: run: unzip -o Politizando_Android_Projeto_V3.zip
 
       - uses: actions/setup-java@v4
         with:
